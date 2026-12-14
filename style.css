@@ -40,3 +40,28 @@ textarea, input[type=date] { width: 100%; border-radius: 8px; border: 0; padding
 .note { font-size: 13px; color: #cfc3d8; } .center { text-align: center; }
 #toast { position: fixed; left: 12px; right: 12px; bottom: 20px; z-index: 8; background: #111; border: 3px solid #ffd23f; border-radius: 14px; padding: 8px; display: flex; gap: 10px; align-items: center; max-width: 520px; margin: auto; }
 #toast img { width: 120px; border-radius: 8px; } #toast p { margin: 0; white-space: pre-wrap; }
+
+/* 2026-12 デザイン改善：黒・白・赤の80年代ヒップホップ。見た目だけで、動きは変えない */
+body { color: #f6f1e7; background-color: #121012;
+  background-image: repeating-linear-gradient(0deg, transparent 0 30px, #000 30px 32px), repeating-linear-gradient(90deg, #1f1a1c 0 66px, #000 66px 68px); }
+.band { border-bottom: 6px solid #e8202a; box-shadow: 0 10px 0 -4px #f6f1e7; margin-bottom: 22px; }
+.band h1 { position: static; display: block; text-align: center; font-size: 46px; font-style: normal; line-height: 1; padding: 10px 0 9px; margin: 0;
+  color: #f6f1e7; background: #0b0a0b; border-top: 6px solid #e8202a; letter-spacing: .14em; text-shadow: none; font-family: "Avenir Next Condensed", "Arial Narrow", -apple-system, sans-serif; font-weight: 900; }
+.tag { display: block; transform: none; border: 0; border-top: 4px solid #e8202a; border-bottom: 4px solid #e8202a; background: none; color: #f6f1e7;
+  text-align: center; letter-spacing: .3em; font-weight: 900; padding: 5px 0; margin: 24px 0 10px; }
+section .tag { margin-top: 0; }
+.card, section { background: #1c191b; border: 2px solid #f6f1e7; border-radius: 4px; box-shadow: 5px 5px 0 #e8202a; margin: 14px 5px 14px 0; }
+.card h2 { color: #ff5a62; letter-spacing: .14em; }
+.count { background: #0b0a0b; border-left: 8px solid #e8202a; border-radius: 0; } .count strong { color: #fff; }
+.warn { border-radius: 4px; border: 3px solid #000; }
+.play { background: #e8202a; color: #fff; border: 3px solid #f6f1e7; border-radius: 6px; box-shadow: 0 7px 0 #000; letter-spacing: .18em; }
+.play:active { box-shadow: 0 3px 0 #000; }
+.btn { background: #2a2528; border: 2px solid #6d6468; border-radius: 4px; }
+.btn.on, .seg button.on { background: #e8202a; border-color: #f6f1e7; }
+.seg button, .step button { border-radius: 4px; }
+.vinyl { border-radius: 4px; } .vinyl i { background: radial-gradient(circle, #e8202a 0 18%, #000 19% 40%, #2c2c2c 41% 44%, #000 45%); box-shadow: 0 0 0 1px #6d6468; }
+#splash { background: #0b0a0b; } #splash b { font-style: normal; color: #f6f1e7; text-shadow: none; letter-spacing: .14em; border-top: 6px solid #e8202a; border-bottom: 6px solid #e8202a; margin-top: 16px; padding: 4px 14px; }
+#toast { border-color: #e8202a; border-radius: 6px; }
+.seg button, .step button { background: #2a2528; border-color: #6d6468; }
+.seg button.on { background: #e8202a; border-color: #f6f1e7; }
+.count strong { white-space: nowrap; }

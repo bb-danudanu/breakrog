@@ -1,5 +1,5 @@
 // 画面とコードだけを端末に保存してオフラインで開く。記録データはここを通らない。
-const V = 'breakrog-v3';
+const V = 'breakrog-v4';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'trio.jpg', 'top.jpg', 'icon-180-v2.png', 'icon-512-v2.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
